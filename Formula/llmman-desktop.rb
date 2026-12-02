@@ -4,7 +4,7 @@
 class LlmmanDesktop < Formula
   desc "Tray icon that opens llmman's web UI and keeps a local llmman serve running"
   homepage "https://github.com/llmmanorg/llmman"
-  version "0.1.747"
+  version "0.1.748"
   license "Apache-2.0"
 
   depends_on :linux
@@ -12,12 +12,12 @@ class LlmmanDesktop < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.747/llmman-desktop-x86_64-unknown-linux-gnu"
-      sha256 "7986c0e8d63194f0f43df878beb2e9dc3a79502e9f96896e4a00480be2f1a9c7"
+      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.748/llmman-desktop-x86_64-unknown-linux-gnu"
+      sha256 "ee107c842567f13632a9218f68e1555c11dd30fa19abc1cfdaf7bb9f07b94512"
     end
     on_arm do
-      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.747/llmman-desktop-aarch64-unknown-linux-gnu"
-      sha256 "4ffb050d5215c515aefa09aa4c46b68bddf662543df585e083b0d2e8e33c1df7"
+      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.748/llmman-desktop-aarch64-unknown-linux-gnu"
+      sha256 "2e2e5ece3ba7ac2576b3db775aea5b7517527387484b0bba1534970ece4facaa"
     end
   end
 
