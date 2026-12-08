@@ -7,7 +7,7 @@
 class Llmman < Formula
   desc "Run any agent on any model, models stored as OCI images"
   homepage "https://github.com/llmmanorg/llmman"
-  version "0.1.777"
+  version "0.1.778"
   license "Apache-2.0"
 
   # Bare binaries, not tarballs, so Homebrew cannot infer the version from
@@ -17,18 +17,18 @@ class Llmman < Formula
     # clear Homebrew error instead of a 404.
     depends_on arch: :arm64
 
-    url "https://github.com/llmmanorg/llmman/releases/download/v0.1.777/llmman-aarch64-apple-darwin"
-    sha256 "f5b05c65e0cd4d99ef36b869b96251629bfe34ef236c10f9e06b027e735da1b4"
+    url "https://github.com/llmmanorg/llmman/releases/download/v0.1.778/llmman-aarch64-apple-darwin"
+    sha256 "9e0db05e01e6fae6fed382294a599e23495ed6e16e52b98b8f70c24aeb7ce6b9"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.777/llmman-x86_64-unknown-linux-gnu"
-      sha256 "e25e1c4763293ae1b7487d871bac53daca0d6d2a9c996ef021bc82de0fe50136"
+      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.778/llmman-x86_64-unknown-linux-gnu"
+      sha256 "e27c6d47bd6cbfce26c334eb7fdaa171148dfb18f879826cd49c98f989e37769"
     end
     on_arm do
-      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.777/llmman-aarch64-unknown-linux-gnu"
-      sha256 "1e540ebd1ccf015d8d71dbe2058e7a3c21065e39bbd0d3d3b6f6245a35d0fcff"
+      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.778/llmman-aarch64-unknown-linux-gnu"
+      sha256 "15eabd274500db21e0ae258c992a1b72e82a684bb5652ced98001997893cacf9"
     end
   end
 
