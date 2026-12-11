@@ -3,10 +3,10 @@
 # macOS only: Linux installs the formula of the same name. llmman.app already
 # bundles llmman, so there is nothing to depend on.
 cask "llmman-desktop" do
-  version "0.1.779"
-  sha256 "35aed4cba0215261bca301a9ec7e5ff5b5c8ceb3949061e44c1d5f375cb7d454"
+  version "0.1.797"
+  sha256 "b55716fdfde4aeaebcb47cdaa6fdc3548d53e1ca9f33334144f16a7732a5fd09"
 
-  url "https://github.com/llmmanorg/llmman/releases/download/v0.1.779/llmman-desktop-aarch64-apple-darwin.dmg"
+  url "https://github.com/llmmanorg/llmman/releases/download/v0.1.797/llmman-desktop-aarch64-apple-darwin.dmg"
   name "llmman"
   desc "Tray icon that opens llmman's web UI and keeps a local llmman serve running"
   homepage "https://github.com/llmmanorg/llmman"
