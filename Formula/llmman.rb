@@ -7,7 +7,7 @@
 class Llmman < Formula
   desc "Run any agent on any model, models stored as OCI images"
   homepage "https://github.com/llmmanorg/llmman"
-  version "0.1.981"
+  version "0.1.1043"
   license "Apache-2.0"
 
   # Bare binaries, not tarballs, so Homebrew cannot infer the version from
@@ -17,24 +17,28 @@ class Llmman < Formula
     # clear Homebrew error instead of a 404.
     depends_on arch: :arm64
 
-    url "https://github.com/llmmanorg/llmman/releases/download/v0.1.981/llmman-aarch64-apple-darwin"
-    sha256 "3762278943825897d4b438876a908d68cac87440cbd12ca7842d596872e5f8b5"
+    url "https://github.com/llmmanorg/llmman/releases/download/v0.1.1043/llmman-aarch64-apple-darwin"
+    sha256 "778eadafd1cef8519dcdf2efe1b8ba0aec41964e608cea336abf88b0e8542dfd"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.981/llmman-x86_64-unknown-linux-gnu"
-      sha256 "58e68ff9121c973ea3f97e0a8a475f8558a438486f333c5cf9166e51db0d63c9"
+      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.1043/llmman-x86_64-unknown-linux-gnu"
+      sha256 "6c35dbeac4e30fe5fd6bf855a92712117ba8dcaccce563ecd00349708ba82817"
     end
     on_arm do
-      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.981/llmman-aarch64-unknown-linux-gnu"
-      sha256 "869c35cbf205ff2a0c8490b01b19bef0c81648e165cec30f2133bc9468973a1d"
+      url "https://github.com/llmmanorg/llmman/releases/download/v0.1.1043/llmman-aarch64-unknown-linux-gnu"
+      sha256 "953398e05ffb4f7f5f6066a66dfd6e587166f62b056150001dfe8a22df62bd58"
     end
   end
 
   def install
     # The staged file keeps its llmman-<triple> asset name.
     bin.install Dir["llmman-*"].first => "llmman"
+    # The download is not executable, and Homebrew only fixes that after this method.
+    chmod 0755, bin/"llmman"
+    system bin/"llmman", "man", "--out-dir", "man"
+    man1.install Dir["man/*.1"]
   end
 
   # `serve` runs in the foreground and logs to stderr, so launchd/systemd
